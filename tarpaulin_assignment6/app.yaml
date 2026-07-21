@@ -1,0 +1,9 @@
+runtime: python312
+
+entrypoint: gunicorn -b :$PORT main:app
+
+env_variables:
+  AUTH0_DOMAIN: "dev-ov5pcxjk8ssqwaex.us.auth0.com"
+  CLIENT_ID: "a82MUmdOrcrFCCvllfNw402ipxOt8uxO"
+  CLIENT_SECRET: "-9y3EYivDIVpRpYkgYzf0S8ZzFJCL6rHcu28_c-VT3SR-6CTd4UCd0kMVx48JAtd"
+  GCS_BUCKET: "assignment6-halei-avatars"

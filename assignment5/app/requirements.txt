@@ -1,0 +1,5 @@
+Flask==3.0.3
+google-cloud-datastore==2.19.0
+requests==2.31.0
+python-jose[cryptography]==3.3.0
+gunicorn==22.0.0
